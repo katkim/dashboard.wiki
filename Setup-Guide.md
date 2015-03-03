@@ -20,6 +20,7 @@ To point your code to an angular script on the Google CDN server, use the follow
  `<!doctype html>`
  
 `<html ng-app>`
+
     `<head>`
 
       `<title>My Angular App</title>`
