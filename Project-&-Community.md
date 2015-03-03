@@ -1,4 +1,4 @@
-The project is at an early stage of development. In the process of comparing JS frameworks, was to reveal that most suitable for our dashboard is AngularJS
+The project is at an early stage of development. During process of comparing JS frameworks, was revealed that AngularJS is the most suitable for our dashboard.
 
 ## Personality
 **Name:** Ekaterina Kim
