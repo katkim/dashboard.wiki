@@ -1,4 +1,4 @@
-The project is at the stage of selecting JSframework. 
+The project is at an early stage of development. In the process of comparing JS frameworks, was to reveal that most suitable for our dashboard is AngularJS
 
 ## Personality
 **Name:** Ekaterina Kim
