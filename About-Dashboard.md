@@ -9,7 +9,7 @@ Dashboards often provide at-a-glance views of KPIs (key performance indicators) 
 * Supports organized business with meaning and useful data
 * Applies human visual perception to visual presentation of information
 
-See detailed description in the [Wikipedia](http://en.wikipedia.org/wiki/Dashboard_%28business%29).
+See detailed [description](http://en.wikipedia.org/wiki/Dashboard_%28business%29).
 
 ## Which the objectives of our dashboard?
 
