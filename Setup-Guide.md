@@ -17,7 +17,7 @@ There are two types of angular script URLs you can point to, one for development
 
 To point your code to an angular script on the Google CDN server, use the following template. This example points to the minified version 1.3.12:
 
-`<html ng-app>`
+<html ng-app>
 
     <head>
 
