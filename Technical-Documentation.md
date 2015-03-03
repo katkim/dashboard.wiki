@@ -1,12 +1,12 @@
 ## Resources
 
 ### Tutorials
-*     Official AngularJS Tutorial
-*     10 Reasons Why You Should Use AngularJS
-*     10 Reasons Why Developers Should Learn AngularJS
-*     Design Principles of AngularJS (video)
-*     Fundamentals in 60 Minutes (video)
-*     For folks with a jQuery background
+*     [Official AngularJS Tutorial](https://docs.angularjs.org/tutorial/index)
+*     [10 Reasons Why You Should Use AngularJS](http://www.sitepoint.com/10-reasons-use-angularjs/)
+*     [10 Reasons Why Developers Should Learn AngularJS](http://www.wintellect.com/devcenter/jlikness/10-reasons-web-developers-should-learn-angularjs)
+*     [Design Principles of AngularJS (video)](https://www.youtube.com/watch?v=HCR7i5F5L8c)
+*     [Fundamentals in 60 Minutes (video)](http://www.youtube.com/watch?v=i9MHigUZKEM)
+*     [For folks with a jQuery background](http://stackoverflow.com/questions/14994391/thinking-in-angularjs-if-i-have-a-jquery-background)
 
 ### Tools
 *     **Getting Started:** [Comparison of the options for starting a new project](http://www.dancancro.com/comparison-of-angularjs-application-starters/)
