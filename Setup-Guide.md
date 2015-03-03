@@ -16,15 +16,15 @@ There are two types of angular script URLs you can point to, one for development
 *     angular.min.js — This is the minified version, which we strongly suggest you use in production.
 
 To point your code to an angular script on the Google CDN server, use the following template. This example points to the minified version 1.3.12:
-> `<!doctype html>`
-> `<html ng-app>`
->    `<head>`
->      `<title>My Angular App</title>`
->      `<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.3.12/angular.min.js"></script>`
->    `</head>`
->    `<body>`
->    `</body>`
->  `</html>`
+`<!doctype html>`
+`<html ng-app>`
+    `<head>`
+      `<title>My Angular App</title>`
+      `<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.3.12/angular.min.js"></script>`
+    `</head>`
+    `<body>`
+    `</body>`
+  `</html>`
 
 ## Downloading and hosting angular files locally
 This option is for those who want to work with angular offline, or those who want to host the angular files on their own servers.
