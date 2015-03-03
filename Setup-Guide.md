@@ -1,11 +1,11 @@
 ## Getting Started
 We want you to have an easy time while starting to use Angular. We've put together the following steps on your path to becoming an Angular expert.
-    1. Read the [conceptual overview](https://docs.angularjs.org/guide/concepts).
-    Understand Angular's vocabulary and how all the Angular components work together.
-    2. Do the [AngularJS Tutorial](https://docs.angularjs.org/tutorial/).
-    Walk end-to-end through building an application complete with tests on top of a node.js web server. Covers every major AngularJS feature and shows you how to set up your development environment.
-    3. Download or clone the [Seed App project template](https://github.com/angular/angular-seed).
-    Gives you a starter app with a directory layout, test harness, and scripts to begin building your application.
+*      Read the [conceptual overview](https://docs.angularjs.org/guide/concepts).
+       Understand Angular's vocabulary and how all the Angular components work together.
+*      Do the [AngularJS Tutorial](https://docs.angularjs.org/tutorial/).
+       Walk end-to-end through building an application complete with tests on top of a node.js web server. Covers every major AngularJS feature and shows you how to set up your development environment.
+*      Download or clone the [Seed App project template](https://github.com/angular/angular-seed).
+       Gives you a starter app with a directory layout, test harness, and scripts to begin building your application.
 
 ## Including angular scripts from the Google CDN
 The quickest way to get started is to point your html <script> tag to a Google CDN URL. This way, you don't have to download anything or maintain a local copy.
@@ -15,15 +15,15 @@ There are two types of angular script URLs you can point to, one for development
 *     angular.min.js — This is the minified version, which we strongly suggest you use in production.
 
 To point your code to an angular script on the Google CDN server, use the following template. This example points to the minified version 1.3.12:
-'<!doctype html>'
-'<html ng-app>'
->   <head>
->     <title>My Angular App</title>
->     <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.3.12/angular.min.js"></script>
->   </head>
->   <body>
->   </body>
-> </html>
+`<!doctype html>`
+`<html ng-app>`
+   `<head>`
+     `<title>My Angular App</title>`
+     `<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.3.12/angular.min.js"></script>`
+   `</head>`
+   `<body>`
+   `</body>`
+ `</html>`
 
 ## Downloading and hosting angular files locally
 This option is for those who want to work with angular offline, or those who want to host the angular files on their own servers.
