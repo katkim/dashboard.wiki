@@ -42,10 +42,10 @@ If you navigate to http://code.angularjs.org/, you'll see a directory listing wi
 Clone your Github repository:
 `git clone "git@github.com:<github username>/angular.js.git"`
 
-Go to the AngularJS directory:
+Go to the [AngularJS](https://angularjs.org/) directory:
 `cd angular.js`
 
-Add the main AngularJS repository as an upstream remote to your repository:
+Add the main [AngularJS](https://angularjs.org/) repository as an upstream remote to your repository:
 `git remote add upstream "https://github.com/angular/angular.js.git"`
 
 Install node.js dependencies:
@@ -54,7 +54,7 @@ Install node.js dependencies:
 Install bower components:
 `bower install`
 
-Build AngularJS:
+Build [AngularJS](https://angularjs.org/):
 `grunt package`
 
 ## Running a Local Development Web Server
@@ -63,7 +63,7 @@ Build AngularJS:
 
 * To access the local server, enter the following URL into your web browser:
 `http://localhost:8000/`
-By default, it serves the contents of the AngularJS project directory.
+By default, it serves the contents of the [AngularJS](https://angularjs.org/) project directory.
 
 * To access the locally served docs, visit this URL:
 `http://localhost:8000/build/docs/`
