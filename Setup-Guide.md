@@ -8,4 +8,4 @@ We want you to have an easy time while starting to use Angular. We've put togeth
        Gives you a starter app with a directory layout, test harness, and scripts to begin building your application.
 
 ## Including angular scripts from the Google CDN
-The quickest way to get started is to point your html <script> tag to a Google CDN URL. This way, you don't have to download anything or maintain a local copy.
+The quickest way to get started is to point your html `script` tag to a Google CDN URL. This way, you don't have to download anything or maintain a local copy.
