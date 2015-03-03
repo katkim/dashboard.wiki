@@ -38,4 +38,33 @@ This option is for those who want to work with angular offline, or those who wan
 
 If you navigate to http://code.angularjs.org/, you'll see a directory listing with all of the angular versions since we started releasing versioned build artifacts (quite late in the project lifetime). Each directory contains all artifacts that we released for a particular version. Download the version you want and have fun.
 
-## Building and Testing AngularJS
+## Building 
+Clone your Github repository:
+`git clone "git@github.com:<github username>/angular.js.git"`
+
+Go to the AngularJS directory:
+`cd angular.js`
+
+Add the main AngularJS repository as an upstream remote to your repository:
+`git remote add upstream "https://github.com/angular/angular.js.git"`
+
+Install node.js dependencies:
+`npm install`
+
+Install bower components:
+`bower install`
+
+Build AngularJS:
+`grunt package`
+
+## Running a Local Development Web Server
+* To start the web server, run:
+`grunt webserver`
+
+* To access the local server, enter the following URL into your web browser:
+`http://localhost:8000/`
+By default, it serves the contents of the AngularJS project directory.
+
+* To access the locally served docs, visit this URL:
+`http://localhost:8000/build/docs/`
+
